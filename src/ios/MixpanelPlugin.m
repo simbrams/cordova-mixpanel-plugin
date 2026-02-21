@@ -112,6 +112,7 @@
 
     Mixpanel* mixpanelInstance = [Mixpanel sharedInstanceWithToken:token];
     [mixpanelInstance setFlushInterval:60];
+    mixpanelInstance.serverURL = @"https://api-eu.mixpanel.com";
 
     pluginResult = [CDVPluginResult resultWithStatus:CDVCommandStatus_OK];
     [self.commandDelegate sendPluginResult:pluginResult callbackId:command.callbackId];

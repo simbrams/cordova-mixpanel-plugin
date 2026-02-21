@@ -215,6 +215,7 @@ public class MixpanelPlugin extends CordovaPlugin {
         boolean trackAutomaticEvents = args.optBoolean(1, true);
         Context ctx = cordova.getActivity();
         mixpanel = MixpanelAPI.getInstance(ctx, token, trackAutomaticEvents);
+        mixpanel.setServerURL("https://api-eu.mixpanel.com");
         cbCtx.success();
         return true;
     }
